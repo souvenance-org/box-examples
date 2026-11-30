@@ -27,19 +27,19 @@ knowledge graph in a `.mem`, a starting point: open it in Souvenance, check the 
 
 A Box carries its knowledge graph as an [RO-Crate](https://www.researchobject.org/ro-crate/)
 (`ro-crate-metadata.json`, JSON-LD), so other tools can read it without Souvenance. Souvenance puts it in every Box
-it exports; for a Box straight from box-maker, `souv export --in-place` adds it.
+it exports; for a Box straight from box-maker, `box_cli export --in-place` adds it.
 
-## souv
+## box_cli
 
-[souv](https://github.com/souvenance-org/souv) is the command-line tool for Boxes (Python 3.9+, standard library
+[box_cli](https://github.com/souvenance-org/box_cli) is the command-line tool for Boxes (Python 3.9+, standard library
 only). It works on any computer, without the app:
 
-    souv info Windsor.mem                  what a Box holds
-    souv ls Windsor.mem                    one line per item
-    souv show Windsor.mem <item>           an item's fields, properties and relations
-    souv validate *.mem                    check Boxes
-    souv export Windsor.mem --in-place     add the RO-Crate and a preview page to the Box
-    souv unpack Windsor.mem <dir>          extract the Box folder, to edit it or keep it in git
-    souv diff old.mem new.mem              what changed between two Boxes
+    box_cli info Windsor.mem                  what a Box holds
+    box_cli ls Windsor.mem                    one line per item
+    box_cli show Windsor.mem <item>           an item's fields, properties and relations
+    box_cli validate *.mem                    check Boxes
+    box_cli export Windsor.mem --in-place     add the RO-Crate and a preview page to the Box
+    box_cli unpack Windsor.mem <dir>          extract the Box folder, to edit it or keep it in git
+    box_cli diff old.mem new.mem              what changed between two Boxes
 
 An unpacked Box with its export has an `index.html`: double-click it to view the Box in a browser.
