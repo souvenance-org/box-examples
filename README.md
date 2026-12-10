@@ -6,16 +6,21 @@ Mac with Souvenance and it unpacks as a Box you can browse, connect and change.
 
 | Box | What |
 |---|---|
-| `Formula1.mem` | Formula 1, 2021-2025: drivers, circuits and races, with some 1900 relations |
+| `Birds.mem` | Fifty birds, each with a picture and a sound: how it looks and sings, where it lives and what it eats |
+| `Heritage.mem` | A template to start a family history in: the templates, the family's relation words and two starter records |
+| `Windsor.mem` | The House of Windsor as a family history: members, places and how they are related |
+| `Painters.mem` | Painters of the Golden Age: who taught whom, who painted what, and where it hangs |
+| `Elements.mem` | The periodic table as records: every element with its mass, melting point and year of discovery |
+| `GrandPrix.mem` | Grand Prix racing, 2021-2025: drivers, circuits and every race |
+| `Apollo.mem` | The Apollo Moon flights, a teaching Box: classes of missions, astronauts, places, and what each must have |
 | `Kubernetes.mem` | Kubernetes: its concepts and how they relate, with links to the sources |
 | `US-Presidents.mem` | Fourteen US presidents, with events and a table each |
-| `Windsor.mem` | The House of Windsor as a family history: members, places and how they are related |
 
 ## Souvenance
 
 [Souvenance](https://sunshine-it.eu/souvenance/) is the app, for iPhone, iPad and Mac. It keeps what you share into
 it in Boxes, private and on your device: no account, and every item is a plain file. You relate items to each other
-and look at a Box as shelves, a story, a map, a graph (Connect) or a table (Data). The examples here are yours to
+and look at a Box as shelves, a story, a map, a graph (Connect) or a table (Data). All but Kubernetes and US Presidents also come with the app. The examples here are yours to
 amend: add items, correct facts, draw new relations, then export the Box again to pass it on.
 
 ## box-maker
