@@ -48,3 +48,5 @@ only). It works on any computer, without the app:
     box_cli diff old.mem new.mem              what changed between two Boxes
 
 An unpacked Box with its export has an `index.html`: double-click it to view the Box in a browser.
+
+More for developers: <https://sunshine-it.eu/souvenance/developers/>
