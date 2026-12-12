@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    container: python:3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: box-examples
+      - uses: actions/checkout@v4
+        with:
+          repository: souvenance-org/box_cli
+          path: box_cli
+      - name: Every Box is valid (errors fail, warnings are shown)
+        working-directory: box_cli
+        run: python -m box_cli validate ../box-examples/*.mem
+      - name: The README's table lists exactly the Boxes
+        working-directory: box-examples
+        run: |
+          ls *.mem | sort > "$RUNNER_TEMP/files"
+          grep -o '^| `[^`]*\.mem`' README.md | sed 's/^| `//; s/`$//' | sort > "$RUNNER_TEMP/table"
+          diff "$RUNNER_TEMP/files" "$RUNNER_TEMP/table" && echo in step
