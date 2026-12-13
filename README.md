@@ -8,7 +8,7 @@ Mac with Souvenance and it unpacks as a Box you can browse, connect and change.
 |---|---|
 | `Birds.mem` | Fifty birds, each with a picture and a sound: how it looks and sings, where it lives and what it eats |
 | `Heritage.mem` | A template to start a family history in: the templates, the family's relation words and two starter records |
-| `Windsor.mem` | The House of Windsor as a family history: members, places and how they are related |
+| `Statistics.mem` | The House of Statistics as a family history: members, places and how they are related |
 | `Painters.mem` | Painters of the Golden Age: who taught whom, who painted what, and where it hangs |
 | `Elements.mem` | The periodic table as records: every element with its mass, melting point and year of discovery |
 | `GrandPrix.mem` | Grand Prix racing, 2021-2025: drivers, circuits and every race |
@@ -32,20 +32,22 @@ knowledge graph in a `.mem`, a starting point: open it in Souvenance, check the 
 
 A Box carries its knowledge graph as an [RO-Crate](https://www.researchobject.org/ro-crate/)
 (`ro-crate-metadata.json`, JSON-LD), so other tools can read it without Souvenance. Souvenance puts it in every Box
-it exports; for a Box straight from box-maker, `box_cli export --in-place` adds it.
+it exports; for a Box straight from box-maker, `box-cli export --in-place` adds it.
 
-## box_cli
+## box-cli
 
-[box_cli](https://github.com/souvenance-org/box_cli) is the command-line tool for Boxes (Python 3.9+, standard library
+[box-cli](https://github.com/souvenance-org/box_cli) is the command-line tool for Boxes (Python 3.9+, standard library
 only). It works on any computer, without the app:
 
-    box_cli info Windsor.mem                  what a Box holds
-    box_cli ls Windsor.mem                    one line per item
-    box_cli show Windsor.mem <item>           an item's fields, properties and relations
-    box_cli validate *.mem                    check Boxes
-    box_cli export Windsor.mem --in-place     add the RO-Crate and a preview page to the Box
-    box_cli unpack Windsor.mem <dir>          extract the Box folder, to edit it or keep it in git
-    box_cli diff old.mem new.mem              what changed between two Boxes
+    pip install box-cli                       install it, once
+
+    box-cli info Statistics.mem                  what a Box holds
+    box-cli ls Statistics.mem                    one line per item
+    box-cli show Statistics.mem <item>           an item's fields, properties and relations
+    box-cli validate *.mem                    check Boxes
+    box-cli export Statistics.mem --in-place     add the RO-Crate and a preview page to the Box
+    box-cli unpack Statistics.mem <dir>          extract the Box folder, to edit it or keep it in git
+    box-cli diff old.mem new.mem              what changed between two Boxes
 
 An unpacked Box with its export has an `index.html`: double-click it to view the Box in a browser.
 
