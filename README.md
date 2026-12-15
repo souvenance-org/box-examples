@@ -8,7 +8,8 @@ Mac with Souvenance and it unpacks as a Box you can browse, connect and change.
 |---|---|
 | `Birds.mem` | Fifty birds, each with a picture and a sound: how it looks and sings, where it lives and what it eats |
 | `Heritage.mem` | A template to start a family history in: the templates, the family's relation words and two starter records |
-| `Statistics.mem` | The House of Statistics as a family history: members, places and how they are related |
+| `Windsor.mem` | The House of Windsor as a family history: members, places and how they are related |
+| `Statistics.mem` | Statistics 1 for business students, a course: describing data, sampling, confidence intervals and testing, and what rests on what |
 | `Painters.mem` | Painters of the Golden Age: who taught whom, who painted what, and where it hangs |
 | `Elements.mem` | The periodic table as records: every element with its mass, melting point and year of discovery |
 | `GrandPrix.mem` | Grand Prix racing, 2021-2025: drivers, circuits and every race |
