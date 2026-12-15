@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     container: python:3
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: box-examples
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: souvenance-org/box_cli
           path: box_cli
