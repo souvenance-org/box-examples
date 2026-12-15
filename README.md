@@ -40,15 +40,15 @@ it exports; for a Box straight from box-maker, `box-cli export --in-place` adds 
 [box-cli](https://github.com/souvenance-org/box_cli) is the command-line tool for Boxes (Python 3.9+, standard library
 only). It works on any computer, without the app:
 
-    pip install box-cli                       install it, once
+    pip install box-cli                          install it, once
 
     box-cli info Statistics.mem                  what a Box holds
     box-cli ls Statistics.mem                    one line per item
     box-cli show Statistics.mem <item>           an item's fields, properties and relations
-    box-cli validate *.mem                    check Boxes
+    box-cli validate *.mem                       check Boxes
     box-cli export Statistics.mem --in-place     add the RO-Crate and a preview page to the Box
     box-cli unpack Statistics.mem <dir>          extract the Box folder, to edit it or keep it in git
-    box-cli diff old.mem new.mem              what changed between two Boxes
+    box-cli diff old.mem new.mem                 what changed between two Boxes
 
 An unpacked Box with its export has an `index.html`: double-click it to view the Box in a browser.
 
