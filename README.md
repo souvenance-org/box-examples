@@ -6,6 +6,7 @@ Mac with Souvenance and it unpacks as a Box you can browse, connect and change.
 
 | Box | What |
 |---|---|
+| `about-box.mem` | This box documents the box format itself, opens in Souvenance Stack view |
 | `Birds.mem` | Fifty birds, each with a picture and a sound: how it looks and sings, where it lives and what it eats |
 | `Heritage.mem` | A template to start a family history in: the templates, the family's relation words and two starter records |
 | `Windsor.mem` | The House of Windsor as a family history: members, places and how they are related |
