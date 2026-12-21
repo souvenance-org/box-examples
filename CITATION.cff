@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these example Boxes, please cite them as below."
+type: dataset
+title: box-examples
+abstract: "Example Souvenance Boxes (.mem): knowledge graphs of people, places, events, notes, links and records and the relations between them, for browsing, teaching and amending in Souvenance."
+authors:
+  - given-names: Bas
+    family-names: Meijer
+    affiliation: Sunshine IT
+    orcid: "https://orcid.org/0009-0000-7483-5228"
+license: MIT
+repository-code: "https://github.com/souvenance-org/box-examples"
+url: "https://sunshine-it.eu/souvenance/"
+keywords:
+  - knowledge graph
+  - linked data
+  - open educational resources
+  - RO-Crate
+  - Souvenance
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25497074"
+    description: "The Box format: a Souvenance Box, the format these Boxes are in"
